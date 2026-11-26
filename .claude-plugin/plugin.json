@@ -1,0 +1,22 @@
+{
+  "name": "roompano",
+  "version": "1.1.0",
+  "description": "Prepare property listing photos for virtual staging or a room-by-room 360° view, and check or rewrite the staging disclosure before a listing goes live.",
+  "author": {
+    "name": "Roompano",
+    "email": "hello@roompano.com",
+    "url": "https://roompano.com/en"
+  },
+  "homepage": "https://roompano.com/en/ai-virtual-staging",
+  "repository": "https://github.com/TJLDC/roompano-skills",
+  "license": "MIT-0",
+  "keywords": [
+    "real-estate",
+    "virtual-staging",
+    "home-staging",
+    "listing-photos",
+    "photography",
+    "disclosure",
+    "compliance"
+  ]
+}

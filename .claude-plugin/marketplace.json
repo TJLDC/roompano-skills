@@ -1,0 +1,23 @@
+{
+  "name": "roompano-skills",
+  "owner": {
+    "name": "Roompano",
+    "email": "hello@roompano.com",
+    "url": "https://roompano.com/en"
+  },
+  "plugins": [
+    {
+      "name": "roompano",
+      "source": "./",
+      "description": "Prepare property listing photos for virtual staging or a room-by-room 360° view, and check or rewrite the staging disclosure before a listing goes live.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "tags": [
+        "real-estate",
+        "virtual-staging",
+        "listing-photos",
+        "disclosure"
+      ]
+    }
+  ]
+}
